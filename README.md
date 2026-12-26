@@ -6,6 +6,23 @@
 
 No ads · 16 languages · Right-to-left support
 
+<table align="center">
+<tr><td align="center" width="320">
+<br>
+<img src="assets/icon.png" alt="ClubMusic" width="96"><br>
+<h3>ClubMusic</h3>
+Android v1.8 · Windows v10.8<br><br>
+<b>📱 Android 7.0+</b><br><br>
+<a href="https://github.com/clubapp8/ClubMusic/releases/download/v10.8/app-arm64-v8a-v1.8.apk"><img src="https://img.shields.io/badge/Download-ARM64-2EA44F?style=for-the-badge&logo=android&logoColor=white" alt="Download-ARM64" height="40"></a><br>
+<a href="https://github.com/clubapp8/ClubMusic/releases/download/v10.8/app-armeabi-v7a-v1.8.apk"><img src="https://img.shields.io/badge/Download-ARMv7-57606A?style=for-the-badge&logo=android&logoColor=white" alt="Download-ARMv7" height="40"></a><br>
+<a href="https://github.com/clubapp8/ClubMusic/releases/download/v10.8/app-universal-v1.8.apk"><img src="https://img.shields.io/badge/Download-Universal-8250DF?style=for-the-badge&logo=android&logoColor=white" alt="Download-Universal" height="40"></a><br><br>
+<b>💻 Windows 10 / 11 (64-bit)</b><br><br>
+<a href="https://github.com/clubapp8/ClubMusic/releases/download/v10.8/ClubMusic_Setup_x64.exe"><img src="https://img.shields.io/badge/Download-Setup-0078D4?style=for-the-badge" alt="Download-Setup" height="40"></a><br>
+<a href="https://github.com/clubapp8/ClubMusic/releases/download/v10.8/ClubMusic_Portable_x64.exe"><img src="https://img.shields.io/badge/Download-Portable-E8710A?style=for-the-badge" alt="Download-Portable" height="40"></a><br><br>
+<sub>Not sure which APK? Pick Universal.</sub><br><br>
+</td></tr>
+</table>
+
 **English** · [فارسی](README.fa.md) · [Telegram](https://t.me/Clubapp8)
 
 <img src="assets/android-banner.png" alt="ClubMusic for Android: library, Now Playing and equalizer" width="100%">
@@ -30,11 +47,15 @@ No ads · 16 languages · Right-to-left support
 
 Android 7.0 or newer.
 
+- **Visualizer** – 208 built-in presets, `.milk` preset support and a full-screen mode.
+- **Output-aware equalizer** – assign presets to speaker, wired, Bluetooth or USB, and import from AutoEq.
+- **ClubMusic icon style** – the new default look for library and settings icons.
+- **Flexible library** – six view sizes with pinch zoom.
 - **Song editing** – change the title, artist, album and other tags, and pick a new cover from your gallery. For formats that cannot be written, the change is kept inside ClubMusic only.
-- **Lyrics** – search online, edit, and save them into the song.
+- **Lyrics** – search online, edit, auto-scroll, choose colors, and save them into the song, with or without translation.
 - **Lyrics translation** – online or offline. Download each language model once for offline use.
 - **Like animations** – many effects, or use your own emoji or picture.
-- **More sound controls** – bass, treble, reverb, balance, stereo width and tempo.
+- **More sound controls** – bass, treble, reverb, balance, stereo width, tempo and pitch.
 - **Widgets** – several home screen widgets and a quick settings play button.
 - **Sleep timer**, swipe gestures and a "keep screen on" option.
 - **Recently added** list.
@@ -47,6 +68,7 @@ Windows 10 / 11 (64-bit).
 
 <img src="https://github.com/user-attachments/assets/2a41fd4f-c6bb-4948-b2ee-4a1849037401" alt="ClubMusic for Windows" width="100%">
 
+- **Fresh look** – Graphite, Aurora and Dusk themes, an Indigo accent, blurred covers and optional glow.
 - **Just drop a folder** – every song inside is added, sub-folders included.
 - **Zoom the lists** with `Ctrl` + mouse wheel.
 - **Follows your speakers** – switch Bluetooth or the default output and playback moves over without a restart.
@@ -63,11 +85,11 @@ Get the latest files from [**Releases**](../../releases).
 
 | Platform | File | For |
 |---|---|---|
-| Android | `app-arm64-v8a-release.apk` | Most phones (smaller download) |
-| Android | `app-armeabi-v7a-release.apk` | Older 32-bit phones |
-| Android | `app-universal-release.apk` | If you are not sure |
-| Windows | `ClubMusic_Setup_x64.exe` | Installer (recommended) |
-| Windows | `ClubMusic_Portable_x64.exe` | Single file, no installation |
+| Android | [`app-arm64-v8a-v1.8.apk`](https://github.com/clubapp8/ClubMusic/releases/download/v10.8/app-arm64-v8a-v1.8.apk) | Most phones (smaller download) |
+| Android | [`app-armeabi-v7a-v1.8.apk`](https://github.com/clubapp8/ClubMusic/releases/download/v10.8/app-armeabi-v7a-v1.8.apk) | Older 32-bit phones |
+| Android | [`app-universal-v1.8.apk`](https://github.com/clubapp8/ClubMusic/releases/download/v10.8/app-universal-v1.8.apk) | If you are not sure |
+| Windows | [`ClubMusic_Setup_x64.exe`](https://github.com/clubapp8/ClubMusic/releases/download/v10.8/ClubMusic_Setup_x64.exe) | Installer (recommended) |
+| Windows | [`ClubMusic_Portable_x64.exe`](https://github.com/clubapp8/ClubMusic/releases/download/v10.8/ClubMusic_Portable_x64.exe) | Single file, no installation |
 
 > Android and Windows may warn you about apps installed from outside a store. Download ClubMusic only from this page or our Telegram channel.
 
