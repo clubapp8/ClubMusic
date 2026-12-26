@@ -2,6 +2,15 @@
 
 # 🎵 ClubMusic
 
+<p align="center">
+<a href="#-android"><img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android"></a>
+<a href="#-windows"><img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yIDJoOS41djkuNUgyek0xMi41IDJIMjJ2OS41aC05LjV6TTIgMTIuNWg5LjVWMjJIMnpNMTIuNSAxMi41SDIyVjIyaC05LjV6Ii8%2BPC9zdmc%2B&logoColor=white" alt="Windows"></a>
+<a href="https://t.me/Clubapp8"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+<a href="README.fa.md"><img src="https://img.shields.io/badge/%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-239F40?style=for-the-badge" alt="فارسی"></a>
+<a href="README.md"><img src="https://img.shields.io/badge/English-1F4E9B?style=for-the-badge" alt="English"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/%C2%A9%20Clubapp8-6E7781?style=for-the-badge" alt="License: Clubapp8"></a>
+</p>
+
 **A free, fast and fully customizable offline music player for Android and Windows**
 
 No ads · 16 languages · Right-to-left support
@@ -24,8 +33,6 @@ Android v1.8 · Windows v10.8<br><br>
 <a href="https://github.com/clubapp8/ClubMusic/releases/download/v10.8/ClubMusic_Portable_x64.exe"><img src="https://img.shields.io/badge/Download-Portable-E8710A?style=for-the-badge" alt="Download-Portable" height="40"></a><br><br>
 </td></tr>
 </table>
-
-**English** · [فارسی](README.fa.md) · [Telegram](https://t.me/Clubapp8)
 
 [Android](#-android) · [Windows](#-windows) · [Download](#️-download)
 
@@ -99,4 +106,4 @@ Questions, ideas and bug reports: **[t.me/Clubapp8](https://t.me/Clubapp8)**
 
 ## 📜 License
 
-Copyright © Club. All rights reserved. You may use the released apps for personal use, but you may not copy, modify, redistribute or resell them.
+Copyright © Clubapp8. All rights reserved. You may use the released apps for personal use, but you may not copy, modify, redistribute or resell them.
