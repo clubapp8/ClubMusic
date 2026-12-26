@@ -8,6 +8,8 @@
 
 بدون تبلیغات · ۱۶ زبان · پشتیبانی از راست‌به‌چپ
 
+<img src="assets/android-banner.png" alt="کلاب‌موزیک اندروید: کتابخانه، صفحهٔ پخش و اکولایزر" width="100%">
+
 <table align="center">
 <tr><td align="center" width="320">
 <br>
@@ -17,17 +19,15 @@
 <b>📱 اندروید ۷ و بالاتر</b><br><br>
 <a href="https://github.com/clubapp8/ClubMusic/releases/download/v10.8/app-arm64-v8a-v1.8.apk"><img src="https://img.shields.io/badge/Download-ARM64-2EA44F?style=for-the-badge&logo=android&logoColor=white" alt="Download-ARM64" height="40"></a><br>
 <a href="https://github.com/clubapp8/ClubMusic/releases/download/v10.8/app-armeabi-v7a-v1.8.apk"><img src="https://img.shields.io/badge/Download-ARMv7-57606A?style=for-the-badge&logo=android&logoColor=white" alt="Download-ARMv7" height="40"></a><br>
-<a href="https://github.com/clubapp8/ClubMusic/releases/download/v10.8/app-universal-v1.8.apk"><img src="https://img.shields.io/badge/Download-Universal-8250DF?style=for-the-badge&logo=android&logoColor=white" alt="Download-Universal" height="40"></a><br><br>
+<a href="https://github.com/clubapp8/ClubMusic/releases/download/v10.8/app-universal-v1.8.apk"><img src="https://img.shields.io/badge/Download-Universal-8250DF?style=for-the-badge&logo=android&logoColor=white" alt="Download-Universal" height="40"></a><br>
+<sub>نمی‌دانی کدام APK؟ Universal را بگیر.</sub><br>
 <b>💻 ویندوز ۱۰ و ۱۱ (۶۴ بیتی)</b><br><br>
 <a href="https://github.com/clubapp8/ClubMusic/releases/download/v10.8/ClubMusic_Setup_x64.exe"><img src="https://img.shields.io/badge/Download-Setup-0078D4?style=for-the-badge" alt="Download-Setup" height="40"></a><br>
 <a href="https://github.com/clubapp8/ClubMusic/releases/download/v10.8/ClubMusic_Portable_x64.exe"><img src="https://img.shields.io/badge/Download-Portable-E8710A?style=for-the-badge" alt="Download-Portable" height="40"></a><br><br>
-<sub>نمی‌دانی کدام APK؟ Universal را بگیر.</sub><br><br>
 </td></tr>
 </table>
 
 [English](README.md) · **فارسی** · [تلگرام](https://t.me/Clubapp8)
-
-<img src="assets/android-banner.png" alt="کلاب‌موزیک اندروید: کتابخانه، صفحهٔ پخش و اکولایزر" width="100%">
 
 </div>
 
