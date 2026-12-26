@@ -28,6 +28,8 @@ Android v1.8 · Windows v10.8<br><br>
 <a href="https://github.com/clubapp8/ClubMusic/releases/download/v10.8/app-armeabi-v7a-v1.8.apk"><img src="https://img.shields.io/badge/Download-ARMv7-57606A?style=for-the-badge&logo=android&logoColor=white" alt="Download-ARMv7" height="40"></a><br>
 <a href="https://github.com/clubapp8/ClubMusic/releases/download/v10.8/app-universal-v1.8.apk"><img src="https://img.shields.io/badge/Download-Universal-8250DF?style=for-the-badge&logo=android&logoColor=white" alt="Download-Universal" height="40"></a><br>
 <sub>Not sure which APK? Pick Universal.</sub><br>
+<a href="https://github.com/clubapp8/ClubMusic/releases/download/v10.8/ClubMusic.Visualizer.v0.8.apk"><img src="https://img.shields.io/badge/Download-Visualizer-D63384?style=for-the-badge&logo=android&logoColor=white" alt="Download-Visualizer" height="40"></a><br>
+<sub>Optional add-on: more visualizers for Android</sub><br><br>
 <b>💻 Windows 10 / 11 (64-bit)</b><br><br>
 <a href="https://github.com/clubapp8/ClubMusic/releases/download/v10.8/ClubMusic_Setup_x64.exe"><img src="https://img.shields.io/badge/Download-Setup-0078D4?style=for-the-badge" alt="Download-Setup" height="40"></a><br>
 <a href="https://github.com/clubapp8/ClubMusic/releases/download/v10.8/ClubMusic_Portable_x64.exe"><img src="https://img.shields.io/badge/Download-Portable-E8710A?style=for-the-badge" alt="Download-Portable" height="40"></a><br><br>
@@ -54,7 +56,7 @@ Android v1.8 · Windows v10.8<br><br>
 
 Android 7.0 or newer.
 
-- **Visualizer** – 208 built-in presets, `.milk` preset support and a full-screen mode.
+- **Visualizer** – 208 built-in presets, `.milk` preset support and a full-screen mode. Install the [ClubMusic Visualizer add-on](https://github.com/clubapp8/ClubMusic/releases/download/v10.8/ClubMusic.Visualizer.v0.8.apk) to add more visualizers.
 - **Output-aware equalizer** – assign presets to speaker, wired, Bluetooth or USB, and import from AutoEq.
 - **ClubMusic icon style** – the new default look for library and settings icons.
 - **Flexible library** – six view sizes with pinch zoom.
@@ -95,6 +97,7 @@ Get the latest files from [**Releases**](../../releases).
 | Android | [`app-arm64-v8a-v1.8.apk`](https://github.com/clubapp8/ClubMusic/releases/download/v10.8/app-arm64-v8a-v1.8.apk) | Most phones (smaller download) |
 | Android | [`app-armeabi-v7a-v1.8.apk`](https://github.com/clubapp8/ClubMusic/releases/download/v10.8/app-armeabi-v7a-v1.8.apk) | Older 32-bit phones |
 | Android | [`app-universal-v1.8.apk`](https://github.com/clubapp8/ClubMusic/releases/download/v10.8/app-universal-v1.8.apk) | If you are not sure |
+| Android | [`ClubMusic.Visualizer.v0.8.apk`](https://github.com/clubapp8/ClubMusic/releases/download/v10.8/ClubMusic.Visualizer.v0.8.apk) | Optional add-on: more visualizers for Android |
 | Windows | [`ClubMusic_Setup_x64.exe`](https://github.com/clubapp8/ClubMusic/releases/download/v10.8/ClubMusic_Setup_x64.exe) | Installer (recommended) |
 | Windows | [`ClubMusic_Portable_x64.exe`](https://github.com/clubapp8/ClubMusic/releases/download/v10.8/ClubMusic_Portable_x64.exe) | Single file, no installation |
 

@@ -30,6 +30,8 @@
 <a href="https://github.com/clubapp8/ClubMusic/releases/download/v10.8/app-armeabi-v7a-v1.8.apk"><img src="https://img.shields.io/badge/Download-ARMv7-57606A?style=for-the-badge&logo=android&logoColor=white" alt="Download-ARMv7" height="40"></a><br>
 <a href="https://github.com/clubapp8/ClubMusic/releases/download/v10.8/app-universal-v1.8.apk"><img src="https://img.shields.io/badge/Download-Universal-8250DF?style=for-the-badge&logo=android&logoColor=white" alt="Download-Universal" height="40"></a><br>
 <sub>نمی‌دانی کدام APK؟ Universal را بگیر.</sub><br>
+<a href="https://github.com/clubapp8/ClubMusic/releases/download/v10.8/ClubMusic.Visualizer.v0.8.apk"><img src="https://img.shields.io/badge/Download-Visualizer-D63384?style=for-the-badge&logo=android&logoColor=white" alt="Download-Visualizer" height="40"></a><br>
+<sub>افزونهٔ اختیاری: ویژوالایزرهای بیشتر برای اندروید</sub><br><br>
 <b>💻 ویندوز ۱۰ و ۱۱ (۶۴ بیتی)</b><br><br>
 <a href="https://github.com/clubapp8/ClubMusic/releases/download/v10.8/ClubMusic_Setup_x64.exe"><img src="https://img.shields.io/badge/Download-Setup-0078D4?style=for-the-badge" alt="Download-Setup" height="40"></a><br>
 <a href="https://github.com/clubapp8/ClubMusic/releases/download/v10.8/ClubMusic_Portable_x64.exe"><img src="https://img.shields.io/badge/Download-Portable-E8710A?style=for-the-badge" alt="Download-Portable" height="40"></a><br><br>
@@ -54,7 +56,7 @@
 
 اندروید ۷ و بالاتر.
 
-- **ویژوالایزر:** ۲۰۸ پریست داخلی، پشتیبانی از فایل `.milk` و حالت تمام‌صفحه.
+- **ویژوالایزر:** ۲۰۸ پریست داخلی، پشتیبانی از فایل `.milk` و حالت تمام‌صفحه. با نصب [برنامهٔ ClubMusic Visualizer](https://github.com/clubapp8/ClubMusic/releases/download/v10.8/ClubMusic.Visualizer.v0.8.apk)، ویژوالایزرهای بیشتری به برنامه اضافه می‌شود.
 - **اکولایزر بر اساس خروجی:** پریست جدا برای اسپیکر، سیمی، بلوتوث یا USB، و افزودن از AutoEq.
 - **سبک آیکون ClubMusic style:** ظاهر پیش‌فرض تازهٔ آیکون‌های کتابخانه و تنظیمات.
 - **کتابخانهٔ منعطف:** شش اندازهٔ نمایش با زوم دو انگشتی.
@@ -95,6 +97,7 @@
 | اندروید | [`app-arm64-v8a-v1.8.apk`](https://github.com/clubapp8/ClubMusic/releases/download/v10.8/app-arm64-v8a-v1.8.apk) | بیشتر گوشی‌ها (حجم کمتر) |
 | اندروید | [`app-armeabi-v7a-v1.8.apk`](https://github.com/clubapp8/ClubMusic/releases/download/v10.8/app-armeabi-v7a-v1.8.apk) | گوشی‌های قدیمی ۳۲ بیتی |
 | اندروید | [`app-universal-v1.8.apk`](https://github.com/clubapp8/ClubMusic/releases/download/v10.8/app-universal-v1.8.apk) | اگر مطمئن نیستی |
+| اندروید | [`ClubMusic.Visualizer.v0.8.apk`](https://github.com/clubapp8/ClubMusic/releases/download/v10.8/ClubMusic.Visualizer.v0.8.apk) | افزونهٔ اختیاری: ویژوالایزرهای بیشتر برای اندروید |
 | ویندوز | [`ClubMusic_Setup_x64.exe`](https://github.com/clubapp8/ClubMusic/releases/download/v10.8/ClubMusic_Setup_x64.exe) | نصب‌کننده (پیشنهادی) |
 | ویندوز | [`ClubMusic_Portable_x64.exe`](https://github.com/clubapp8/ClubMusic/releases/download/v10.8/ClubMusic_Portable_x64.exe) | تک‌فایل بدون نصب |
 
